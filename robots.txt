@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yitongperruqueria.vilanovailageltru.info/sitemap.xml
