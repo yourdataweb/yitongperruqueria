@@ -1,212 +1,211 @@
 {
- "lang": "en",
- "locale": "en_GB",
- "ogLocale": "en_GB",
- "pathPrefix": "../",
- "countryName": "Spain",
- "brand_sub": "Perruqueria · Vilanova i la Geltrú",
- "nav": {
-  "s1": "The salon",
-  "s2": "Services",
-  "s3": "Your visit",
-  "s4": "Care",
-  "s5": "Reviews",
-  "contact": "Contact",
-  "skip": "Skip to main content",
-  "label": "Main navigation"
- },
- "hero": {
-  "eyebrow": "Carrer de Menéndez y Pelayo, 23 · Vilanova i la Geltrú",
-  "title": "YITONG PERRUQUERÍA, perruqueria a Vilanova",
-  "subtitle": "YITONG PERRUQUERÍA és perruqueria a Carrer de Menéndez y Pelayo, 23, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
-  "ctaPrimary": "Book an appointment",
-  "ctaSecondary": "Get directions",
-  "fact1": "Perruqueria a Vilanova i la Geltrú",
-  "fact2": "Atenció directa",
-  "fact3": "Telèfon de contacte",
-  "viewOnGoogle": "See the Google listing",
-  "photoAlt": "Interior de perruqueria YITONG PERRUQUERÍA",
-  "photoCredit": "Photo"
- },
- "about": {
-  "eyebrow": "The shop",
-  "title": "Cuts and colour done with judgement",
-  "lead": "A salon that looks at the hair before touching it: what it can take, what suits it, and what is achievable in one session.",
-  "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
-  "body2": "Els clients en destaquen el tracte i la claredat. YITONG PERRUQUERÍA treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
-  "fact1Label": "On som",
-  "fact1Value": "Carrer de Menéndez y Pelayo",
-  "fact2Label": "Servei",
-  "fact2Value": "A Vilanova i la comarca",
-  "fact3Label": "Contacte",
-  "fact3Value": "Directe",
-  "fact4Label": "Feina",
-  "fact4Value": "Amb pressupost previ"
- },
- "features": {
-  "eyebrow": "Services",
-  "title": "What we do",
-  "lead": "These are the usual services. If yours is not here, ask.",
-  "items": {
-   "p1": {
-    "title": "Cut",
-    "text": "With the time it needs and a shape that suits your face."
-   },
-   "p2": {
-    "title": "Colour",
-    "text": "Full colour and roots, mixed for the hair in front of us."
-   },
-   "p3": {
-    "title": "Highlights",
-    "text": "Lightening without damage, with a gradient that survives regrowth."
-   },
-   "p4": {
-    "title": "Styling",
-    "text": "For a particular day, or to leave with your hair done."
-   },
-   "p5": {
-    "title": "Treatments",
-    "text": "Hydration and repair for hair that has taken a beating."
-   },
-   "p6": {
-    "title": "Advice at home",
-    "text": "What to use between visits, without selling you what you do not need."
-   }
+  "lang": "en",
+  "locale": "en_GB",
+  "ogLocale": "en_GB",
+  "pathPrefix": "../",
+  "countryName": "Spain",
+  "brand_sub": "Perruqueria · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "The salon",
+    "s2": "Services",
+    "s3": "Your visit",
+    "s4": "Care",
+    "s5": "Reviews",
+    "contact": "Contact",
+    "skip": "Skip to main content",
+    "label": "Main navigation"
+  },
+  "hero": {
+    "eyebrow": "Carrer de Menéndez y Pelayo, 23 · Vilanova i la Geltrú",
+    "title": "YITONG PERRUQUERÍA, perruqueria a Vilanova",
+    "subtitle": "YITONG PERRUQUERÍA és perruqueria a Carrer de Menéndez y Pelayo, 23, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "ctaPrimary": "Book an appointment",
+    "ctaSecondary": "Get directions",
+    "fact1": "Perruqueria a Vilanova i la Geltrú",
+    "fact2": "Atenció directa",
+    "fact3": "Telèfon de contacte",
+    "viewOnGoogle": "See the Google listing",
+    "photoAlt": "Interior de perruqueria YITONG PERRUQUERÍA",
+    "photoCredit": "Photo"
+  },
+  "about": {
+    "eyebrow": "The shop",
+    "title": "Cuts and colour done with judgement",
+    "lead": "A salon that looks at the hair before touching it: what it can take, what suits it, and what is achievable in one session.",
+    "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
+    "body2": "Els clients en destaquen el tracte i la claredat. YITONG PERRUQUERÍA treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
+    "fact1Label": "On som",
+    "fact1Value": "Carrer de Menéndez y Pelayo",
+    "fact2Label": "Servei",
+    "fact2Value": "A Vilanova i la comarca",
+    "fact3Label": "Contacte",
+    "fact3Value": "Directe",
+    "fact4Label": "Feina",
+    "fact4Value": "Amb pressupost previ"
+  },
+  "features": {
+    "eyebrow": "Services",
+    "title": "What we do",
+    "lead": "These are the usual services. If yours is not here, ask.",
+    "items": {
+      "p1": {
+        "title": "Cut",
+        "text": "With the time it needs and a shape that suits your face."
+      },
+      "p2": {
+        "title": "Colour",
+        "text": "Full colour and roots, mixed for the hair in front of us."
+      },
+      "p3": {
+        "title": "Highlights",
+        "text": "Lightening without damage, with a gradient that survives regrowth."
+      },
+      "p4": {
+        "title": "Styling",
+        "text": "For a particular day, or to leave with your hair done."
+      },
+      "p5": {
+        "title": "Treatments",
+        "text": "Hydration and repair for hair that has taken a beating."
+      },
+      "p6": {
+        "title": "Advice at home",
+        "text": "What to use between visits, without selling you what you do not need."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "Your visit",
+    "title": "What coming in is like",
+    "lead": "Trucar, explicar què cal i acordar quan es fa.",
+    "note": "If you need to move your slot, give as much notice as you can: your appointment time is someone else's.",
+    "items": {
+      "s1": {
+        "title": "You book",
+        "text": "By phone or by dropping in, saying which service you want."
+      },
+      "s2": {
+        "title": "We talk",
+        "text": "What you want, what is possible and how long it needs, before starting."
+      },
+      "s3": {
+        "title": "We work",
+        "text": "With the time booked and unhurried."
+      },
+      "s4": {
+        "title": "You leave knowing how",
+        "text": "How to keep it at home and when to come back."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Care and hygiene",
+    "title": "El criteri és el servei",
+    "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
+    "note": "If you have ever reacted to a dye, always say so before we start.",
+    "chip1": "Atenció directa",
+    "chip2": "Pressupost clar",
+    "chip3": "Feina acabada",
+    "chip4": "Seguiment"
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "What customers say",
+    "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
+    "starsLabel": "{n} out of 5 stars",
+    "reviewsWord": "reviews",
+    "onGoogle": "on Google",
+    "readAll": "Read all reviews",
+    "items": {
+      "r1": {
+        "text": "I was delighted with the service and the lovely animals that made my stay so much more pleasant.",
+        "author": "Alejandra Collarte",
+        "meta": "2 months ago",
+        "stars": "5"
+      },
+      "r2": {
+        "text": "As always, I'm thrilled with the results of my manicure. There's no design Yoli can't do, and she also has great prices for manicure, pedicure, and ha…",
+        "author": "Sonia L",
+        "meta": "a month ago",
+        "stars": "5"
+      },
+      "r3": {
+        "text": "It's a place I've known for many years, and they're very professional, with a pleasant atmosphere and good prices.",
+        "author": "maria maria",
+        "meta": "a year ago",
+        "stars": "5"
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Book an appointment",
+    "lead": "The phone is the quickest way to find a slot. If you prefer to drop in, the salon is close by.",
+    "addressLabel": "Address",
+    "phoneNote": "Direct line to the salon.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Google listing",
+    "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
+    "mapLoad": "Load the map",
+    "mapTitle": "Map showing the salon location",
+    "ctaCall": "Call the shop",
+    "ctaDirections": "Directions",
+    "whatsappCta": "Message on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Perruqueria a Carrer de Menéndez y Pelayo, 23, Vilanova i la Geltrú.",
+    "navTitle": "Sections",
+    "contactTitle": "Contact",
+    "legalTitle": "Information",
+    "siteLink": "Google listing",
+    "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
+  },
+  "meta": {
+    "title": "YITONG PERRUQUERÍA · YITONG PERRUQUERÍA, perruqueria a Vilanova · Vilanova i la Geltrú",
+    "description": "Perruqueria a Carrer de Menéndez y Pelayo, 23, Vilanova i la Geltrú. YITONG PERRUQUERÍA, amb atenció directa i telèfon de contacte.",
+    "ogAlt": "YITONG PERRUQUERÍA, perruqueria a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Perruqueria · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Accept",
+    "reject": "Essentials only",
+    "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
+  },
+  "a11y": {
+    "langSwitch": "Language switch",
+    "menuToggle": "Open the menu"
+  },
+  "offer": {
+    "kicker": "Made to measure for your business",
+    "title": "You only have to decide whether you want it.",
+    "lead": "",
+    "priceWasLabel": "Building it from scratch",
+    "priceWas": "€800 – 1,800 + maintenance",
+    "priceNowLabel": "With us",
+    "priceNow": "€120",
+    "priceNowNote": "a year + VAT",
+    "priceEquiv": "",
+    "features": [
+      "Subdomain and hosting included",
+      "In Catalan, Spanish and English",
+      "Designed for mobile, tablet and desktop",
+      "With a selection of your customers' best Google reviews"
+    ],
+    "until": "Online until",
+    "days": "{n} days left",
+    "cta": "I'll take it",
+    "ctaPhone": "Call and keep it",
+    "ctaMail": "Write and keep it",
+    "contact": "Talk to someone on the team",
+    "call": "Call us",
+    "close": "Close",
+    "pill": "What is this website?",
+    "foot": "{terms}",
+    "termsLabel": "Terms",
+    "termsHref": "https://websites.datarellie.com/conditions.html",
+    "barLead": "Your website for"
   }
- },
- "menu": {
-  "eyebrow": "Your visit",
-  "title": "What coming in is like",
-  "lead": "Trucar, explicar què cal i acordar quan es fa.",
-  "note": "If you need to move your slot, give as much notice as you can: your appointment time is someone else's.",
-  "items": {
-   "s1": {
-    "title": "You book",
-    "text": "By phone or by dropping in, saying which service you want."
-   },
-   "s2": {
-    "title": "We talk",
-    "text": "What you want, what is possible and how long it needs, before starting."
-   },
-   "s3": {
-    "title": "We work",
-    "text": "With the time booked and unhurried."
-   },
-   "s4": {
-    "title": "You leave knowing how",
-    "text": "How to keep it at home and when to come back."
-   }
-  }
- },
- "aside": {
-  "eyebrow": "Care and hygiene",
-  "title": "El criteri és el servei",
-  "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
-  "note": "If you have ever reacted to a dye, always say so before we start.",
-  "chip1": "Atenció directa",
-  "chip2": "Pressupost clar",
-  "chip3": "Feina acabada",
-  "chip4": "Seguiment"
- },
- "reviews": {
-  "eyebrow": "Reviews",
-  "title": "What customers say",
-  "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
-  "starsLabel": "{n} out of 5 stars",
-  "reviewsWord": "reviews",
-  "onGoogle": "on Google",
-  "readAll": "Read all reviews",
-  "items": {
-   "r1": {
-    "text": "I was delighted with the service and the lovely animals that made my stay so much more pleasant.",
-    "author": "Alejandra Collarte",
-    "meta": "2 months ago",
-    "stars": "5"
-   },
-   "r2": {
-    "text": "As always, I'm thrilled with the results of my manicure. There's no design Yoli can't do, and she also has great prices for manicure, pedicure, and ha…",
-    "author": "Sonia L",
-    "meta": "a month ago",
-    "stars": "5"
-   },
-   "r3": {
-    "text": "It's a place I've known for many years, and they're very professional, with a pleasant atmosphere and good prices.",
-    "author": "maria maria",
-    "meta": "a year ago",
-    "stars": "5"
-   }
-  }
- },
- "contact": {
-  "eyebrow": "Contact",
-  "title": "Book an appointment",
-  "lead": "The phone is the quickest way to find a slot. If you prefer to drop in, the salon is close by.",
-  "addressLabel": "Address",
-  "phoneNote": "Direct line to the salon.",
-  "plusCodeLabel": "Plus code",
-  "listingLabel": "Google listing",
-  "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
-  "mapLoad": "Load the map",
-  "mapTitle": "Map showing the salon location",
-  "ctaCall": "Call the shop",
-  "ctaDirections": "Directions",
-  "whatsappCta": "Message on WhatsApp"
- },
- "footer": {
-  "tagline": "Perruqueria a Carrer de Menéndez y Pelayo, 23, Vilanova i la Geltrú.",
-  "navTitle": "Sections",
-  "contactTitle": "Contact",
-  "legalTitle": "Information",
-  "siteLink": "Google listing",
-  "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
- },
- "meta": {
-  "title": "YITONG PERRUQUERÍA · YITONG PERRUQUERÍA, perruqueria a Vilanova · Vilanova i la Geltrú",
-  "description": "Perruqueria a Carrer de Menéndez y Pelayo, 23, Vilanova i la Geltrú. YITONG PERRUQUERÍA, amb atenció directa i telèfon de contacte.",
-  "ogAlt": "YITONG PERRUQUERÍA, perruqueria a Vilanova i la Geltrú"
- },
- "brand": {
-  "sub": "Perruqueria · Vilanova i la Geltrú"
- },
- "cookies": {
-  "policy": "Cookies",
-  "accept": "Accept",
-  "reject": "Essentials only",
-  "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
- },
- "a11y": {
-  "langSwitch": "Language switch",
-  "menuToggle": "Open the menu"
- },
- "offer": {
-  "kicker": "Made to measure for your business",
-  "title": "You only have to decide whether you want it.",
-  "lead": "",
-  "priceWasLabel": "Building it from scratch",
-  "priceWas": "€800 – 1,800 + maintenance",
-  "priceNowLabel": "With us",
-  "priceNow": "€120",
-  "priceNowNote": "a year + VAT",
-  "priceEquiv": "That is €10 a month, all included.",
-  "features": [
-   "Your address, phone and opening hours, exactly as they are",
-   "Your real Google reviews, nothing invented",
-   "In Catalan, Spanish and English",
-   "Subdomain and hosting included",
-   "Designed for mobile, tablet and desktop"
-  ],
-  "until": "Online until",
-  "days": "{n} days left",
-  "cta": "I'll take it",
-  "ctaPhone": "Call and keep it",
-  "ctaMail": "Write and keep it",
-  "contact": "Talk to someone on the team",
-  "call": "Call us",
-  "close": "Close",
-  "pill": "What is this website?",
-  "foot": "{terms}",
-  "termsLabel": "Terms",
-  "termsHref": "https://websites.datarellie.com/conditions.html",
-  "barLead": "Your website for"
- }
 }
