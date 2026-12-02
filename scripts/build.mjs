@@ -358,7 +358,10 @@ function buildLocale(lang) {
         pill: OF.pill,
         foot: OF.foot,
         termsLabel: OF.termsLabel,
-        termsHref: OF.termsHref,
+        /* Base only: the panel appends "#<lang>" so the terms open at the
+           visitor's own language. */
+        termsHrefBase: (OF.termsHref || "").split("#")[0] ||
+          "https://websites.datarellie.com/conditions.html",
       },
       json: "",
     },
