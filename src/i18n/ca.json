@@ -41,7 +41,8 @@
     "fact3Label": "Contacte",
     "fact3Value": "Directe",
     "fact4Label": "Feina",
-    "fact4Value": "Amb pressupost previ"
+    "fact4Value": "Amb pressupost previ",
+    "illustrationAlt": "Il·lustració d'un racó de perruqueria amb mirall, cadira i prestatges"
   },
   "features": {
     "eyebrow": "Serveis",
@@ -179,7 +180,7 @@
     "menuToggle": "Obre el menú"
   },
   "offer": {
-    "kicker": "L'hem fet a mida per al teu negoci",
+    "kicker": "L'hem feta per al teu negoci",
     "title": "Només has de decidir si la vols.",
     "lead": "",
     "priceWasLabel": "Fer-la des de zero",
@@ -187,12 +188,12 @@
     "priceNowLabel": "Amb nosaltres",
     "priceNow": "120 €",
     "priceNowNote": "l'any + IVA",
-    "priceEquiv": "",
+    "priceEquiv": "Són 10 € al mes, tot inclòs.",
     "features": [
-      "Subdomini i hosting inclòs",
-      "En català, castellà i anglès",
-      "Dissenyat per a mòbil, tauleta i ordinador",
-      "Amb una selecció de les millors resenyes dels teus clients a Google"
+      "Tres idiomes: català, castellà i anglès",
+      "Preparada per a Google i per als assistents d'IA",
+      "Les teves opinions reals de Google, ja incloses",
+      "Feta per al mòbil, la tauleta i l'ordinador"
     ],
     "until": "En línia fins al",
     "days": "Queden {n} dies",
@@ -203,9 +204,8 @@
     "call": "Truca'ns",
     "close": "Tanca",
     "pill": "Què passa amb aquesta web?",
-    "foot": "{terms}",
+    "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
     "termsLabel": "Condicions",
-    "termsHref": "https://websites.datarellie.com/conditions.html",
-    "barLead": "La teva web per"
+    "termsHref": "https://static-websites.datarellie.com/conditions.html"
   }
 }

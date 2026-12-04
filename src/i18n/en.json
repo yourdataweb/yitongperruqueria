@@ -41,7 +41,8 @@
     "fact3Label": "Contacte",
     "fact3Value": "Directe",
     "fact4Label": "Feina",
-    "fact4Value": "Amb pressupost previ"
+    "fact4Value": "Amb pressupost previ",
+    "illustrationAlt": "Illustration of a salon corner with mirror, chair and shelves"
   },
   "features": {
     "eyebrow": "Services",
@@ -179,7 +180,7 @@
     "menuToggle": "Open the menu"
   },
   "offer": {
-    "kicker": "Made to measure for your business",
+    "kicker": "We built it for your business",
     "title": "You only have to decide whether you want it.",
     "lead": "",
     "priceWasLabel": "Building it from scratch",
@@ -187,12 +188,12 @@
     "priceNowLabel": "With us",
     "priceNow": "€120",
     "priceNowNote": "a year + VAT",
-    "priceEquiv": "",
+    "priceEquiv": "That is €10 a month, all included.",
     "features": [
-      "Subdomain and hosting included",
-      "In Catalan, Spanish and English",
-      "Designed for mobile, tablet and desktop",
-      "With a selection of your customers' best Google reviews"
+      "Three languages: Catalan, Spanish and English",
+      "Ready for Google and for AI assistants",
+      "Your real Google reviews, already in place",
+      "Built for phone, tablet and desktop"
     ],
     "until": "Online until",
     "days": "{n} days left",
@@ -203,9 +204,8 @@
     "call": "Call us",
     "close": "Close",
     "pill": "What is this website?",
-    "foot": "{terms}",
+    "foot": "Secure payment. {terms}. If you do not want it, we take it down when the period ends at no cost.",
     "termsLabel": "Terms",
-    "termsHref": "https://websites.datarellie.com/conditions.html",
-    "barLead": "Your website for"
+    "termsHref": "https://static-websites.datarellie.com/conditions.html"
   }
 }

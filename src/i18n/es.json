@@ -41,7 +41,8 @@
     "fact3Label": "Contacte",
     "fact3Value": "Directe",
     "fact4Label": "Feina",
-    "fact4Value": "Amb pressupost previ"
+    "fact4Value": "Amb pressupost previ",
+    "illustrationAlt": "Ilustración de un rincón de peluquería con espejo, sillón y estantes"
   },
   "features": {
     "eyebrow": "Servicios",
@@ -179,7 +180,7 @@
     "menuToggle": "Abre el menú"
   },
   "offer": {
-    "kicker": "La hemos hecho a medida para tu negocio",
+    "kicker": "La hemos hecho para tu negocio",
     "title": "Solo tienes que decidir si la quieres.",
     "lead": "",
     "priceWasLabel": "Hacerla desde cero",
@@ -187,12 +188,12 @@
     "priceNowLabel": "Con nosotros",
     "priceNow": "120 €",
     "priceNowNote": "al año + IVA",
-    "priceEquiv": "",
+    "priceEquiv": "Son 10 € al mes, todo incluido.",
     "features": [
-      "Subdominio y hosting incluido",
-      "En catalán, castellano e inglés",
-      "Diseñado para móvil, tableta y ordenador",
-      "Con una selección de las mejores reseñas de tus clientes en Google"
+      "Tres idiomas: catalán, castellano e inglés",
+      "Preparada para Google y para los asistentes de IA",
+      "Tus opiniones reales de Google, ya incluidas",
+      "Hecha para el móvil, la tableta y el ordenador"
     ],
     "until": "En línea hasta el",
     "days": "Quedan {n} días",
@@ -203,9 +204,8 @@
     "call": "Llámanos",
     "close": "Cerrar",
     "pill": "¿Qué pasa con esta web?",
-    "foot": "{terms}",
+    "foot": "Pago seguro. {terms}. Si no la quieres, la retiramos al acabar el periodo sin coste.",
     "termsLabel": "Condiciones",
-    "termsHref": "https://websites.datarellie.com/conditions.html",
-    "barLead": "Tu web por"
+    "termsHref": "https://static-websites.datarellie.com/conditions.html"
   }
 }
