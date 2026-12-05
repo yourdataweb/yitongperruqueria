@@ -18,7 +18,7 @@
   "hero": {
     "eyebrow": "Carrer de Menéndez y Pelayo, 23 · Vilanova i la Geltrú",
     "title": "YITONG PERRUQUERÍA, perruqueria a Vilanova",
-    "subtitle": "YITONG PERRUQUERÍA és perruqueria a Carrer de Menéndez y Pelayo, 23, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "subtitle": "YITONG PERRUQUERÍA és perruqueria a Carrer de Menéndez y Pelayo, 23, , a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
     "ctaPrimary": "Demanar cita",
     "ctaSecondary": "Com arribar-hi",
     "fact1": "Perruqueria a Vilanova i la Geltrú",
@@ -154,7 +154,7 @@
     "whatsappCta": "Escriure per WhatsApp"
   },
   "footer": {
-    "tagline": "Perruqueria a Carrer de Menéndez y Pelayo, 23, Vilanova i la Geltrú.",
+    "tagline": "Perruqueria a Carrer de Menéndez y Pelayo, 23, , Vilanova i la Geltrú.",
     "navTitle": "Seccions",
     "contactTitle": "Contacte",
     "legalTitle": "Informació",
@@ -163,7 +163,7 @@
   },
   "meta": {
     "title": "YITONG PERRUQUERÍA · YITONG PERRUQUERÍA, perruqueria a Vilanova · Vilanova i la Geltrú",
-    "description": "Perruqueria a Carrer de Menéndez y Pelayo, 23, Vilanova i la Geltrú. YITONG PERRUQUERÍA, amb atenció directa i telèfon de contacte.",
+    "description": "Perruqueria a Carrer de Menéndez y Pelayo, 23, , Vilanova i la Geltrú. YITONG PERRUQUERÍA, amb atenció directa i telèfon de contacte.",
     "ogAlt": "YITONG PERRUQUERÍA, perruqueria a Vilanova i la Geltrú"
   },
   "brand": {
@@ -188,7 +188,7 @@
     "priceNowLabel": "Amb nosaltres",
     "priceNow": "120 €",
     "priceNowNote": "l'any + IVA",
-    "priceEquiv": "Són 10 € al mes, tot inclòs.",
+    "priceEquiv": "",
     "features": [
       "Tres idiomes: català, castellà i anglès",
       "Preparada per a Google i per als assistents d'IA",
@@ -206,6 +206,6 @@
     "pill": "Què passa amb aquesta web?",
     "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
     "termsLabel": "Condicions",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }

@@ -1,6 +1,6 @@
 # YITONG PERRUQUERÍA
 
-> Perruqueria a Carrer de Menéndez y Pelayo, 23, Vilanova i la Geltrú. YITONG PERRUQUERÍA, amb atenció directa i telèfon de contacte.
+> Perruqueria a Carrer de Menéndez y Pelayo, 23, , Vilanova i la Geltrú. YITONG PERRUQUERÍA, amb atenció directa i telèfon de contacte.
 
 Perruqueria · Vilanova i la Geltrú.
 
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://yitongperruqueria.vilanovailageltru.info/) — default
-- [Español](https://yitongperruqueria.vilanovailageltru.info/es/)
-- [English](https://yitongperruqueria.vilanovailageltru.info/en/)
+- [Català](https://yitong-perruqueria.vilanovailageltru.info/) — default
+- [Español](https://yitong-perruqueria.vilanovailageltru.info/es/)
+- [English](https://yitong-perruqueria.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://yitongperruqueria.vilanovailageltru.info
-- Sitemap: https://yitongperruqueria.vilanovailageltru.info/sitemap.xml
+- Home: https://yitong-perruqueria.vilanovailageltru.info
+- Sitemap: https://yitong-perruqueria.vilanovailageltru.info/sitemap.xml

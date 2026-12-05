@@ -457,8 +457,13 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   color: rgba(246, 243, 242, .84);
   line-height: 1.45;
 }
+/* Sized explicitly: the shared icon set declares only a viewBox, and a bare
+   <svg> with no width takes the container's width — 288 px of bike became a
+   full-width glyph on the first migrated site. */
 .hero__facts svg {
   flex: none;
+  width: 16px;
+  height: 16px;
   margin-top: .2rem;
   color: var(--accent-300);
 }

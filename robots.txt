@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yitongperruqueria.vilanovailageltru.info/sitemap.xml
+Sitemap: https://yitong-perruqueria.vilanovailageltru.info/sitemap.xml
